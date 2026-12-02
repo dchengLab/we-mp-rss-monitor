@@ -22,6 +22,8 @@ This is a Muse skill. Copy the whole folder to
 ## Files
 
 - `SKILL.md` — the method, verified live on 2026-12-02 for the account 神哥说
+- `bot.md` — self-contained instructions for another agent to do the whole
+  setup end to end, including what to verify and what not to do
 - `skill.yaml` — skill metadata
 - `scripts/mp_id_from_article.py` — decode an article link to fakeid / book id
 - `scripts/fix_article_links.py` — fix stored WR links in the WeRSS database
