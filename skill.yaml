@@ -1,0 +1,5 @@
+name: "we_mp_rss_monitor"
+title: "Monitor a WeChat Official Account with WeRSS"
+description: "Deploy WeRSS on this VM, authorize WeRead by QR scan, identify any official account from one of its article links, add it, and verify its articles and RSS feed."
+category: "Work and knowledge"
+include_in_prompt: true
