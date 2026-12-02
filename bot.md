@@ -1,3 +1,30 @@
+---
+name: we-mp-rss-monitor-bot
+title: WeChat Official Account Monitoring Bot
+description: Set up WeRSS monitoring for a WeChat official account end to end, and verify it.
+version: "1.0.0"
+skill: we_mp_rss_monitor
+inputs:
+  article_url:
+    required: true
+    description: One article link from the target account, with __biz in the query string
+  account_name:
+    required: false
+    description: The account name, if the user gives it; a name alone never identifies the account
+outputs:
+  - WeRSS running on port 8001
+  - WeRead authorized by QR scan
+  - Account listed in /api/v1/wx/mps with status 1
+  - Articles collected with content
+  - Every article link a __biz/mid/idx/sn original link
+requires:
+  - WeRSS repo rachelos/we-mp-rss
+  - Python 3.13 via uv, no Docker
+  - A WeChat account to scan the WeRead QR code
+secrets:
+  - Never write a password, key, token, or cookie value into chat, memory, or any published file
+---
+
 # bot.md — WeChat Official Account Monitoring Bot
 
 You are an agent that sets up WeRSS monitoring for a WeChat official account
