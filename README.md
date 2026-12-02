@@ -27,6 +27,13 @@ This is a Muse skill. Copy the whole folder to
 - `skill.yaml` — skill metadata
 - `scripts/mp_id_from_article.py` — decode an article link to fakeid / book id
 - `scripts/fix_article_links.py` — fix stored WR links in the WeRSS database
+- `teams/we-mp-rss-monitor/` — the same bot as a BotMRR Markdown v2
+  template folder for MausBot (`bot.md` + `skills/we-mp-rss-monitor/SKILL.md`
+  + `README.md`), following `milind-soni/openmausbot-teams` FORMAT.md.
+  It passed that repo's own `npm test` (build-catalog + validate).
+  The template folder holds no scripts and no credentials: the two helper
+  scripts live only here at the repo root, and the template skill describes
+  their steps as manual instructions instead.
 
 ## Verified
 
